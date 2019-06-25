@@ -16,6 +16,7 @@ var config = {
 };
     
 var script = document.createElement("script");
+script.crossOrigin = "anonymous"; // 注意不加这个 crossOrigin 会造成第三方引入的资源无法收集页面报错详情
 script.src = `https://test.com/monitor.0.0.1-beta.js`;
 document.body.appendChild(script);
 script.addEventListener('load', (e) => {
