@@ -5,7 +5,7 @@
 | method | String | post | POST，GET | 埋点上报请求方法 |
 | url | String | - | - | 埋点上报url地址 |
 | id | String | - | - | 标识当前用户 |
-
+| record | Boolean | - | - | 是否开启录制 |
 
 ## 引入
 
